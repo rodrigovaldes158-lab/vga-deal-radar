@@ -1,8 +1,40 @@
 {
   "service": "PPA",
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "note": "Diario Financiero (M&A) + GDELT + operaciones curadas. Ver Investment Banking Report (Landmark + DF) en la app.",
   "deals": [
+    {
+      "id": "cl-1l4brbx",
+      "date": "2026-12-06",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "La fórmula de los Ansaldo",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "La fórmula de los Ansaldo",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53SGpIZ3JqWE45NHUtOWlyNHRXazRoNEN2YkJPbTkzSnlPMGVGQmV2d255OGVfSm52c0JUUHhTbHByLU5ieGQ2VG1CVUtsWHp0SHdQbm9OU3c5UTJKWXJtak1EdGNqc3R0R2tEOQ?oc=5"
+    },
+    {
+      "id": "cl-jzj2b4",
+      "date": "2026-12-06",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "El huaso salmonero que quiere comprar Ventisqueros",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "El huaso salmonero que quiere comprar Ventisqueros",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdDBRdm9kdFFOYjV5ZENlSWZnb1gzVGwwQmJYUzdxZVI0eTA2X0JTRWcwaURSWGVOX3loOU1QWHY4bEg1c050Wng4anIyUDN5MlNSQWVqLVVSNU9md0FmRmFFbTNUR25WR3BuNDlxZ0FVeDRrTnpsZ0FYOGFSaG5MaERoRU1LbENCTEIwSHRB?oc=5"
+    },
     {
       "id": "cl-h12gh5",
       "date": "2026-12-05",
@@ -18,6 +50,38 @@
       "summary": "Juan de Antonio, fundador de Cabify: “La industria de la tecnología es un Instagram de likes en torno a las valorizaciones”",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1huV0h4Sl9ZZXk1NEszbDdnMnZwcWEzMm1wRTNCc01NTm1CbXIwTTg4Sld0UzQyeUVyQmlCbnlEVFhTZW5JU0M0a3BjbGRKWFpWYVEyZ0NsTE4xd0EySFRnbFQ4OTRUb1c4eFhkd1doeFpydy1yYjl0WWx3U0pkYmhGd3RpZFZzTTVZUDJweEl1eURpdTZpUFRIX0lOVTFGVzZMVkdhNjJtUEpTUE55LW5B?oc=5"
+    },
+    {
+      "id": "cl-1annopu",
+      "date": "2026-12-04",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "La nueva apuesta de Tottus en carnes: invierte $ 116 millones en laboratorio y endurece los filtros para sus proveedores",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": "$ 116 millones",
+      "summary": "La nueva apuesta de Tottus en carnes: invierte $ 116 millones en laboratorio y endurece los filtros para sus proveedores",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHNISlYzZ1Q2ZVluNm9iMVpzWGVpd0VOUGlLaXRZSTdnblFoN0dnbDh2UHgwZ1pqQVdSQ1J4eGtkU1pmWU1Rckh5d0xSVHVobEpPN1BTUWtBakU3cVNXbEdfWm10aEo0dFgxZDdpQzNXNGhvWlhUYVp1cGhKanpFV1h0TzZhWjV2V0FUNmhLd1huQ1QyUmpqNXlzWQ?oc=5"
+    },
+    {
+      "id": "cl-ivzlya",
+      "date": "2026-12-04",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Gratuidad universitaria y libre competencia",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Gratuidad universitaria y libre competencia",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0Frb0NuN3FsOUdNN2V1Wkh2LS1qaG1jb3JaU25Lbm5IWWoxZTE1Z3RKTGR5NWxyRjFBWXhDZU9hLVR5S1MtaFg0ZkQyTmNkMlpxWGNzbmhsUFRSMVh3OTZvLXB2eGhBSVotd3dJanktYkRIWFBYQXFjNkhUR0FBaWl5RExIVXR2RHp5Z1FWcGZrMVNVVkYtN3JnaEZfMFlO?oc=5"
     },
     {
       "id": "cl-17mzfna",
@@ -52,22 +116,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1E2TWJFYVVMZEwyM1E0azlKMEJvRl91bjBpandaZmxfbk95eG91RzZ6Yk9tM2V3QlNGTzBPYjM0WG44T042VTkzV3ZFQjVMSnY2Y3d4ZzJoNlQxMEMzdlJIV2ZHUmRvaXlibVNCZFJfWXVYdTdsYl9ZOFFTM2hRQ2R1dEVRS1c4QjRqUURUbWNyWWZmSnlIdXNRM2JtU3FtRnF3M1dubk9zcDdNM0ZGTUs1ZTNUVTYw?oc=5"
     },
     {
-      "id": "cl-1fy2dv3",
-      "date": "2026-12-04",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbFBXQnp4S1JUeDhMYzJnVF9yS1ZiUGhuY0RONzM5djBmZXNWaFBnV21sa2tOX29LR2pubEpfSTA2ajltLThIcnZaUV9MLXVWQUVnSmdrWTBjaDdoblVDNlhKMkZwcGdHRVFYekFpUzliaC0yVkw3bzlLQTQ4Y3J0TVdzdGJJbHhLc3lfV3pieXJZbkRSaE1WLV9Vbm5PYzh3Vk5YYWZGNHZwdXc0cjFncVk0SDJkZjRqMHc?oc=5"
-    },
-    {
       "id": "cl-1e6edc9",
       "date": "2026-12-04",
       "approxDate": false,
@@ -98,6 +146,22 @@
       "summary": "Anthropic ingresará al Nasdaq 100 el 21 de diciembre bajo el nuevo mecanismo Fast Entry",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYkZ0M1dBMXVUWi1laFREM3J6QmFhSzhJLUJNYWlTbHIzOWRqeVRaLWRxdHZSSzBucWpjOExXMmVpWnl6SUxyNmRMTlUtX0NOVHhQNTI3ei1LSlRvVWFVMjl5OGxvN2NrYll1X1dOVk8tbkZQYk43RnEyMC1PckE3YnJzTTZIbzQ5aVV1cWhnc25NdmkxdkhrOERQTVFYYjVPVFY4d3FxVXVrSU5td2ZfdDFVUlY?oc=5"
+    },
+    {
+      "id": "cl-8km6kp",
+      "date": "2026-12-04",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Nace Magallánica Airlines: la aerolínea aún en el papel que tendría trato especial para residentes de la región",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Nace Magallánica Airlines: la aerolínea aún en el papel que tendría trato especial para residentes de la región",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXdnOW9BcWR6VjBJR20zbkR5ZjZQS0dlMWhPRTdNcFhvMDMtcXAtQzUyWDZzRkVfcDlSenNMcjRCdlYzSDdabU1DUngzZlp2WWRVUUFwMXJlUXlna3JXd2hNTkRiaW0ydVVBbGNXbHFJOGdtSjdQTnA0YVltdmcteXpjbTlnSU0td0xUQkNkVVVNTGJQM1hBWlQtYzhiLXoxV3F4UXBmYnViNDhvbmlnZVk3cWd5UDZZbUE?oc=5"
     },
     {
       "id": "cl-1l6p3tr",
@@ -148,20 +212,20 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzUtVmE5NnRMeVVhNHFMNGlJNFptdGZEVXJRUWttMkNjQms2bUk2TDViRmF5SV9fVExDRkZZbEVuNDBNcVp5bWdlXzNLbXNlT213azJXaE5kZ0pLSnZtNERFaVdnbUZWbnAzM0Z0dHQtSnFSdXhweUp5b2Z0S2p1MjBpM3loVVVNZzVxeDNFQ005Z0Uzcm9oNEJTYVZzSXRC?oc=5"
     },
     {
-      "id": "cl-1w27oqv",
+      "id": "cl-1d88obi",
       "date": "2026-12-03",
       "approxDate": false,
       "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Acciones de Victoria's Secret se desploman tras débiles resultados y el cierre de Adore Me",
+      "acquirer": "Tras cerrar la",
+      "target": "de Empresas Banmédica, Patria mueve la grúa y debuta",
+      "headline": "",
       "country": "Chile",
       "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "Acciones de Victoria's Secret se desploman tras débiles resultados y el cierre de Adore Me",
+      "summary": "Tras cerrar la compra de Empresas Banmédica, Patria mueve la grúa y debuta en el directorio de Help Seguros",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3Rad2xiTy1pZnBXVmxWMUppMWpWVEM3RUw4VkJQZGJ1QXh4cHRNQ2I3VkZnbncxdUJfVzNzQV9rc294Rnd0bk9senc5eGdhQ09JTkl6TzBMcHByWmNFY0ZRaXQ4QmtPNURiempiWnBZdkFnYW4xaTltbzBlc3dIYmFXWlNZYnlJT3JLZHFwZWYybV9jQU5aSG9USmRkc2FkX0tNdjNIdWJnYm9yRDZVOExraVprZzFwS3lB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFhQS3ItMzBNOXdkcEhUbnc2ZVp1R1lEd3JWSGpfaVladkdOcEFtdDRKNFUxRE9NTk5DYWx1WHhPSkU5VkJZdkZ0ZFEzbjBtTUIxbWRJVURub0xYajV5alFOeFp3enJoU0ZmSVNfWW9IRUp1OVNfbXgwdTllbVRlYnFpYVZCM01aUTBJQkRmMFN4TU1ZSTBiQUNkQ2R0aEhPTjZKRzZnS1JCQQ?oc=5"
     },
     {
       "id": "cl-17mer9l",
@@ -180,20 +244,36 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUdZSllHS2JvMDhkQVNfTVFYN0xnZC1MNERIU1pSLVZIUU1QUHB4U2w2VzQ3emFPZ3oyR1JmanlIa0VRUlhkMVNnU1BHZlZNc0M3S1FFZmpodTFCREdIT0poYkM5cGs0SV9Va2c3LXNCTzRtTFRYa1BPLUZoVk44RzFsUWFPV0RHU1BSN191UHRFNVhYSHYyYkQtYWFNS2Y3OTB6Y05nMU80UTJ4Rnd3alZjNGVxcnM?oc=5"
     },
     {
-      "id": "cl-1ji2465",
+      "id": "cl-1c0cp7o",
       "date": "2026-12-03",
       "approxDate": false,
       "auto": true,
       "acquirer": "",
       "target": "",
-      "headline": "SMA formula cinco cargos contra minera de BHP que está en cierre y arriesga multas por US$ 17,8 millones",
+      "headline": "Lo que debes saber a esta hora de la tarde",
       "country": "Chile",
       "region": "CL",
       "sector": "",
-      "value": "US$ 17,8 millones",
-      "summary": "SMA formula cinco cargos contra minera de BHP que está en cierre y arriesga multas por US$ 17,8 millones",
+      "value": null,
+      "summary": "Lo que debes saber a esta hora de la tarde",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFdkOUhTMGd6WXZrR2JMRWw0QmNtY01fYzRtZDJ0b1lwM2ZmYVVoMnJaWDdwVUR5TkJsMmN0UVdTX3ZXZTkwUGtJUnhsYWtvWWg1M1dPU1ROVV9DeUhwNVZqWlZXVURsTmFkVEtaRDVfbWQwRUNtTklvUHNERDBKNTJTSGpHMWRqa243S2wxdzQ4MGdnWGRIQzdtUk1wcXItZHU3MVhBLXNxbS1G?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVFtUEJRSUhCTEthYjVxTWVwZXRaWDY2Z0czUzUwZTZqTzRaeTJqUGtxUW1BdE5NN0ctc2VpeUliWnh5b1VqUUEwY2pVS1oxRktYRmY3MTV5dUg3dWE2ejA5MzZ3eXpSNFVkNDVQM2c5MVJLVzN4NVJhYTFsZ1BsSUdNQTI?oc=5"
+    },
+    {
+      "id": "cl-1w27oqv",
+      "date": "2026-12-03",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Acciones de Victoria's Secret se desploman tras débiles resultados y el cierre de Adore Me",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Acciones de Victoria's Secret se desploman tras débiles resultados y el cierre de Adore Me",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3Rad2xiTy1pZnBXVmxWMUppMWpWVEM3RUw4VkJQZGJ1QXh4cHRNQ2I3VkZnbncxdUJfVzNzQV9rc294Rnd0bk9senc5eGdhQ09JTkl6TzBMcHByWmNFY0ZRaXQ4QmtPNURiempiWnBZdkFnYW4xaTltbzBlc3dIYmFXWlNZYnlJT3JLZHFwZWYybV9jQU5aSG9USmRkc2FkX0tNdjNIdWJnYm9yRDZVOExraVprZzFwS3lB?oc=5"
     },
     {
       "id": "cl-7mmodx",
@@ -210,6 +290,22 @@
       "summary": "Musk busca sellar la fusión entre SpaceX y Tesla antes de Navidad, ante el temor de los inversionistas de pagar un precio excesivo",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2tpUnEyNnVTT25EWS1NYVAxZzBoMWpZWEhHeXY0NWxsNVd2M3FzbVRxRXZLT3RFalZhNERlT2lIUkEwUUlWTUQ0T2hvMHFhdXMwYmZZOWlYb0ZFUmFHdVdwVTlXOFFxZDczUWR2dzZMLTBtdmZWcE1lMmlFMl9Ta0RFT2VOc0ROdTQySkpPZTJUbDVDN3ZqdzlvdWY0cUJjcHdFRmpScjlTalFadmJfRTRYbnkxMEEyMTUwNFRB?oc=5"
+    },
+    {
+      "id": "cl-de7bwr",
+      "date": "2026-12-02",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "BHP Ventures abre oficina en Chile y sale a buscar startups mineras en Sudamérica",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "BHP Ventures abre oficina en Chile y sale a buscar startups mineras en Sudamérica",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQjI4clRDdW1IYlkwdVFEZ180dDZEQ1RiR1FEekltU09DSW9vYWxGWTc0NU1sMzRTOS1CeGdWQVpUUUpRY1pUWWh6YnI2S1MwVEVSNFZVTXF5TjNPWFp6Mmc0MkV6M3dmNjlscHhjbjJvVGs5NmNzckJWQW81MjZSMk16dzRTRHQ1Y25WdzRQNmdWYVJ6UmpRY09hUm0yX0FRdko1NENpVUhjY2hJTDM4bHVCYng0TGk5?oc=5"
     },
     {
       "id": "cl-g1bjy2",
@@ -242,54 +338,6 @@
       "summary": "Los seis negocios que demostraron la astucia ganadora de Warren Buffett y marcaron su carrera",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnpNcDliRUtDdzA0cFBfZGVKRG1tWWRVT29FSmR1SHd2aGt3dk9pQng3NzlOd05aSzU3MnBZYnRnWjdlVG4weEY0UDRkYXdrNnlDbWc2djNFYTVlU0RTS0pkTnA1Mk1Cb0k2bFZEalBSTXpFOHJDdXdrZ1ZPVnpVVHhSZVRBNjhLVHdfM0k0dVJWeDZQQVE4ZnZoTW53YkppeGhmVnR3TVJ0Y3Jm?oc=5"
-    },
-    {
-      "id": "latam-12c7zx2",
-      "date": "2026-12-02",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "JetSmart apuesta por crecer en Colombia: “Vamos a invertir US$ 1.500 millones para alcanzar las 30 aeronaves en 2030”",
-      "country": "Chile",
-      "region": "LATAM",
-      "sector": "",
-      "value": "US$ 1.500 millones",
-      "summary": "JetSmart apuesta por crecer en Colombia: “Vamos a invertir US$ 1.500 millones para alcanzar las 30 aeronaves en 2030”",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3FTQW1PWTdsOHRhbFJjWTFsaUFycE9LUEp5cjZSdU03Y2UzMlNuR241NmdodUViWmRvSHRadzB0Z1pUUVVDcno0al9MMEl5YTdySXFmUllxWGw3UWlhUTFpN3Zfd0hhc3hnSXpVS3lOZktiSlJfOUdrYkRyUVhLTVRTcVplM0plVk1mdHhrWlRTQXl2ZVlDSlJuU2hIaENKNkNGaWpzYXd1UkpNVlA5eURB?oc=5"
-    },
-    {
-      "id": "cl-12xdr2r",
-      "date": "2026-12-02",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Radiografía a la herencia de Warren Buffett: quién se quedará con su fortuna y qué pasará con Berkshire",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Radiografía a la herencia de Warren Buffett: quién se quedará con su fortuna y qué pasará con Berkshire",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1plOVlLWmpsUEpOdGtYcFg2a3FvUTItSmJVSHM5cFRRT2NENzBSRWZIcmdiQTJ2ODdkTExyazQ4NXFkeVlqRnNVWVZ5d19JU3dGN3JJWjdVOHV3RE9Sa3RDWlRzQWhvM1NJQ0tiTDJyR2VRV2t6R3hEaUlTWGE5T3cwY3NPbEVBd1c4UnEwNlZvOXN3TmRYTzRUS2xHZmxDX1hodTE3bWcxMmhF?oc=5"
-    },
-    {
-      "id": "latam-6js2jw",
-      "date": "2026-12-02",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Cencosud lanza Makro Giga en Argentina con un formato mayorista inspirado en su operación en Brasil",
-      "country": "Chile",
-      "region": "LATAM",
-      "sector": "",
-      "value": null,
-      "summary": "Cencosud lanza Makro Giga en Argentina con un formato mayorista inspirado en su operación en Brasil",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEtOek9ZN1RNanlmbGhMdGhfUTBScW9LcTRLYUVIUjJWc0p1cVRFVXk1LW55a3lZUGI5azh4T2s4dFYwS2NPOUlXUjE5dFlvSk1jdWtlUWh1ak12RlNXU1ptUWVackM2QngzNzdTZ0d2Z0VibmdKd1NBR3h6N2VtQ0plX1ZmZHRMNE55U0JjV0Q2UU01dWFBOWlIa0l0ZzBkeUhHNTdTVS1Sa3IwclpzTUp0ZzQzLXltQ29n?oc=5"
     },
     {
       "id": "cl-1671pq5",
@@ -340,38 +388,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMlJYNHE2ZWRjc1ZJNHJ4aUR5M2VoZWJMRzU1TUlJMTE0S2ZOU2QtbWhhRmFQVUZMM2JfMFdwa0RMRnBodnVFOHBlYmZsZTlaRTAzWlBrbkVkV2RvVHJ3R1ZXTU95aXBDU2FhT2RkLTdIc29CbU0ySGRGNDhhZWZ1Z0hOOG1Ud0JTTHRGNEhPVkswQ0FyOGw2MFFVYUVqTEF0ZFVrVy0wZU1xdDBidW43ZURlN0c3aG8?oc=5"
     },
     {
-      "id": "cl-1jo90tl",
-      "date": "2026-12-01",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Quiroz admite que la última cifra de Imacec “es un resultado que no nos gusta”, pero dice que ve \"señales alentadoras\"",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Quiroz admite que la última cifra de Imacec “es un resultado que no nos gusta”, pero dice que ve \"señales alentadoras\"",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkRWUnBBdWN2R2xsYnlpalVEcV9aNi1sYjhRcnhLc3RNc29HckFjS0tQUXRfTlFRWUpnUVdLNFVIcEkxZEZpSmNmNldzaXJNajZGRERpU1dfbE1Dd1R2NUhDNFBhMXd3VDBfTzFFRmVVYkczUUV5OG1mZXBGTnRmMWhCOE5FWFBZZWF6TE1RblY4NXMwemY0aUhHeks2b0NKd0tocnJRSVdBX3BqU3JSZHRycnFMUXNl?oc=5"
-    },
-    {
-      "id": "cl-i91s3u",
-      "date": "2026-12-01",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Ejecutivo presenta indicaciones en MK4: mejora gobernanza del Fonavi y faculta a la CMF para intervenir AGF",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "Finanzas / Seguros",
-      "value": null,
-      "summary": "Ejecutivo presenta indicaciones en MK4: mejora gobernanza del Fonavi y faculta a la CMF para intervenir AGF",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeC1jN2IwM1ZoY0VZRTJ6ZTUzbHVtbHd4ZVRuWndoQk1zNFJsSU1DQ3NMdl9VdUlLcERnNk85UzAzb2tkb1dvQ18tQ2V2aE5rVVhXaTh3azBacjl0UlpEdXB5UnVQSnZ1dmRvaTEzb25lbElTcEVXQm8wTGk3Y3MxQXRXMUt2b2lOdFlPZ1pzc0FqNllwUVlMaVRNdkNZUUFOY19DZ3BaWngzc2k4S1E?oc=5"
-    },
-    {
       "id": "cl-h2inxa",
       "date": "2026-12-01",
       "approxDate": false,
@@ -388,6 +404,22 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWNaUldMcWJobW1Xc1JNd1M0S09mSUFzWEh5Y1ZBUVI3WWxIWUlUWDZxaFp1MnhDV0RKNUFVS3d4SFhCb09EX3JFT3RGYkpMX1pyc0FvSlBkdm1PVHRqUWxaLXI0VElWekhkWnY4SU9NbV9ZMTBZTGxyd19lV1o1MzlQY19lQUVjYmZDYVdaNlJOR1M0N2w1S05Pc0lVa1pEOXFoTlVNTzg?oc=5"
     },
     {
+      "id": "cl-1jo90tl",
+      "date": "2026-12-01",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Quiroz admite que la última cifra de Imacec “es un resultado que no nos gusta”, pero dice que ve \"señales alentadoras\"",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Quiroz admite que la última cifra de Imacec “es un resultado que no nos gusta”, pero dice que ve \"señales alentadoras\"",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkRWUnBBdWN2R2xsYnlpalVEcV9aNi1sYjhRcnhLc3RNc29HckFjS0tQUXRfTlFRWUpnUVdLNFVIcEkxZEZpSmNmNldzaXJNajZGRERpU1dfbE1Dd1R2NUhDNFBhMXd3VDBfTzFFRmVVYkczUUV5OG1mZXBGTnRmMWhCOE5FWFBZZWF6TE1RblY4NXMwemY0aUhHeks2b0NKd0tocnJRSVdBX3BqU3JSZHRycnFMUXNl?oc=5"
+    },
+    {
       "id": "cl-11zhs36",
       "date": "2026-12-01",
       "approxDate": false,
@@ -402,22 +434,6 @@
       "summary": "A solicitud de la CMF: Plansee corrige aviso de OPA por Molymet y suma acciones adquiridas en abril",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNURLZ0c2Ni1HR2Nld1Q2ODJPS0loMHc0ZUpzWDBiN1c5VExmZDJuSzFGenRZX01YSUJMY01RcFFyVXRiVzRmbFFrb2VzaHBTNmpKWEFybHRvUWRNcXhlWk9zUFZKaHBlMHJRWWNzSkdkaWtqWi1DTEdTT2tsRlBYRFhhMGFMNXpfSzFfeDNEMnM3M0ZObFVGTnJWTE5VTHRqQU5jN3RvZ045NDlmUTRB?oc=5"
-    },
-    {
-      "id": "cl-33i3n1",
-      "date": "2026-12-01",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Buenaventura, minera peruana ligada al grupo Luksic, replantea el desarrollo de su megaproyecto de cobre Trapiche",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "Minería",
-      "value": null,
-      "summary": "Buenaventura, minera peruana ligada al grupo Luksic, replantea el desarrollo de su megaproyecto de cobre Trapiche",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0ZlcjZOWVVORW1DMVhZR1NDOTN4a3ZCbFJvY1BHLW5uX1d2bmw1a0JUSlpRZnRkS19VcDlDWVhNbWEwYUk0MDJzTmJJTy10SmNxd1dLdVFSck9iVVk2Mjk1VmVlQ254Wk5YeldBbXFYVVkxSi1FQmZ2Q0NONEZEUXV6dDh6UHk2QV9qSllhMk84SmQ3aVpNbDdzTnFjX2EwMk1Ec0tuS3huZw?oc=5"
     },
     {
       "id": "cl-vtte9j",
@@ -468,36 +484,36 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVpmSEE1NTJ0U0ltT1pEaVNtTmFFTndLTmhRZ3dvWUdlY3pIR3R1NjRCQVE4RDYtQ3o3cGo4Y2psZlRsbThEdktJUF9MSEJnWmVVQ1lwSFUtRVdySXd0djRlUENTNHktemd6LTRLeE81MW1VUmcyWU5YaXFTVkw1cnNMc1ladmxqaDVIdUUzQ2lxZVdOd0xYdkdzX0pmd0dwcHJjMW05THREVEpuNDlNNDFQMmZlQQ?oc=5"
     },
     {
-      "id": "cl-1q8ay7g",
+      "id": "cl-1fbzut2",
       "date": "2026-12-01",
       "approxDate": false,
       "auto": true,
       "acquirer": "",
       "target": "",
-      "headline": "Fonavi y la crisis de vivienda: un problema extraordinario requiere herramientas extraordinarias",
+      "headline": "Nuevas normas bajarían en hasta 25% el ingreso requerido para comprar un departamento",
       "country": "Chile",
       "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "Fonavi y la crisis de vivienda: un problema extraordinario requiere herramientas extraordinarias",
+      "summary": "Nuevas normas bajarían en hasta 25% el ingreso requerido para comprar un departamento",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVFtUEpZdkFrZHVidk1pZWI4cG44d1B3RHo1Y20yQXEzSVI1WmVLU0ZiaW1rbUlXMXhjblprcWJ0RDZSUEgzVnJMZUcxbThWTnZXM2o2ZnJEaGx1Ry1RYTJ6V1pvdHUyWEdJV1ZsNGhuNUVPa3hEMk9KZW5PRERLMXN2RTc3VnM5Q055Y1VpTVdHY29RVndySFZhUXJVS1JwOGFyUEQ3cw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjR6OVc1OUlBVnRQU3JtMGFmX1d2ajBreWVGZTdkakkyQmFWdm43dTA5R09nemZVOVVjV09tZDQzY0JnYThKVXJiYS00Z2JnV2lPdXU4RHZYUDJvMDMybnlGenV3WENmWlZOZzBqQzZUdHUteXNER0d1TG1ZQTZjZV8tSllhdTcyMGtIT1JienpxUklscUZUUGUyb1RYT1dHbDBJVUxuMEFTcm04aXhWSg?oc=5"
     },
     {
-      "id": "cl-9sx55c",
-      "date": "2026-11-30",
+      "id": "cl-11dwysa",
+      "date": "2026-12-01",
       "approxDate": false,
       "auto": true,
       "acquirer": "",
       "target": "",
-      "headline": "IPSA sube por cuarta sesión, completa un avance de 6% en noviembre y se acerca a los 10.900 puntos",
+      "headline": "Grupo Prada cambia su nombre a Grupo 1913 tras comprar Versace",
       "country": "Chile",
       "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "IPSA sube por cuarta sesión, completa un avance de 6% en noviembre y se acerca a los 10.900 puntos",
+      "summary": "Grupo Prada cambia su nombre a Grupo 1913 tras comprar Versace",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1MUdmM2ZsRDdTUzN0UTNBckJ0UnY2S0h5UmdDY182VnNIbGFIMnBLSHpQbDljd0tfQmc3TUl0T2hJM0RVZnZiT3k1RDR6RUl3SjdQQndVSTFQeWd2dXJuZU9NRnROZk9N?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGZLT3hjc3FUSjBtZ3NjOHd4N0REMUZJRjFlaHk3OU5hZkJSdEhKSmRoVnI5amhLRWNPVWYzeVp2NVNacXdlb1BEQV9WS20yaUF6NVYtc3ZSTUNOY3V3TXRiakpCelJfTmFDUzFwb3QxY1h0YWk3THJFRG5rYmpPRVNlYkczZm5kc1J6eFBTRVFmOVZ5NnZ1TnFiTWQ2UQ?oc=5"
     },
     {
       "id": "cl-g2cc0a",
@@ -532,6 +548,22 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHhRdnJmUldxalQtZEhraFhMX1FCLUkzNk5fb2J4a0htT25VN1BGMThNbE45eTlzS0VWRVpjb1ItcERsVVhsdFR2aFdWQlBsYUcydnI4ZFA1TDJ4YmNtQWRzRHJ1QWoyZkFXV19ydjVWd0NfR0tNRzQwWF9IY0pKTUZ6ZUZtOXN0M3JRZzNfU20zNzk0MFFBNDk1bEVMdzF5VUtDV2QyODZnb0cybUJtUlBaVmRmQQ?oc=5"
     },
     {
+      "id": "cl-rgg4lj",
+      "date": "2026-11-30",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Fundación Defendamos la Ciudad solicita hacerse parte en juicio contra cambios urbanísticos del gobierno y pide dejar sin efecto decreto",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Fundación Defendamos la Ciudad solicita hacerse parte en juicio contra cambios urbanísticos del gobierno y pide dejar sin efecto decreto",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdUJBMDZGRHpYZWNtWHVVb2FuRzV0YlRxWmlqRExnUERKcEY3LURTR1BSRHRqVGcxY19vTjZhM1ZKVmJBT3NZQ2d1LXNkYkRmMjVNZjMyUFN0M05aNF9RdE9nMzJaTFVRbHo5ZEJQcWNreVRjNHExODROeW1RcHZ5bWxhXzNWWVduZzNkRTdsUjNCTTBZdXhIaVFWdkhQMUUyanZxNmNib1J6QkVGMFpF?oc=5"
+    },
+    {
       "id": "cl-2tq73l",
       "date": "2026-11-30",
       "approxDate": false,
@@ -546,22 +578,6 @@
       "summary": "Las ciudades de América Latina no vamos a esperar a la próxima COP",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTd6OUM4LS10V1o0Vjh1cEQ5QmU1VzZINmx5RHhMZEVpQVpybC1Qazh6SkhfWU13aTVGMlh3eFBvTDZQZDcza0hhb25sc0NKSjlaODhUUThiM09GaTc0WXItUncxWms2UWZnODdFWndBbTZ1SEh0a2JqeXpPMUpfdkVtZ3VCaHJCMVc1WkF1bzRpc1NZVTdHNUFWd1hLTTN6eFhOUWNzdw?oc=5"
-    },
-    {
-      "id": "cl-aygvhh",
-      "date": "2026-11-30",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Proveedor pide la quiebra de gigante china que construye la Línea 7 del Metro y acusa deudas impagas por $ 668 millones",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": "$ 668 millones",
-      "summary": "Proveedor pide la quiebra de gigante china que construye la Línea 7 del Metro y acusa deudas impagas por $ 668 millones",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWJJcUVXR01PdXpMZVQ5WnRQdm1QLUNpbE13OGRXdDRtc0FzZEY5Sm5Hb0dfYmdYckptc2Vvc2JpWXNWckJTTExPb1FVSE54VjF0b1BoZkNPZHcwZ2YxY2ExaW1WRmRkWHBFbDdjak1lV1ZkSi1sdlVtcEgzakRpUjJSRTRoVEFYSEtGX290VUlGcW5Ja2hnVjljRkYxS1U?oc=5"
     },
     {
       "id": "us-18flrrp",
@@ -596,38 +612,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1ljYWFneEQ3WFdKVnF2dnk2WXRTN2sydkdQNElHN1hBSHZ6UGlXUUxYLS1QLU1WRFFtZWU4V2hTYjlFU0dvaHdrbEtTSWF2NlhsOVhSX21jOV9vTVNSVGtITWVSZ1V0R1Jrd3NSNGc1TmMxbHJkNFBfVjN1dkJ0M3BKTDlMVVBTT21na2J4X1d1Q0h3aEl6Y3N1RDhjVTk5NjZMVWU2azgwYXh1QUVydg?oc=5"
     },
     {
-      "id": "cl-h45dds",
-      "date": "2026-11-29",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Juan de Dios Larraín: “No conozco ninguna otra actividad que sea un catalizador de sueños ajenos”",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Juan de Dios Larraín: “No conozco ninguna otra actividad que sea un catalizador de sueños ajenos”",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1F0NnJVWW5XOUd3VjVTUWY4YkROQlh1Z3pfRTdkS1hCeExrNlBDWFgxUGsxR3lrTzNkT1AwVzVtVVhjNW1OMk1TRGQ2NVhFUzNMVy1Zc2VacFhMMjBCbFlPaDcxcFdzMk5RT0dob2FKQ2pNbGxFU3ZBRDN5Wi1tdTZ6a2lqZ3RDNWNuS1NPWmtHaHJ5NXJ5Um9RS0F6Skxzbkxv?oc=5"
-    },
-    {
-      "id": "us-22177u",
-      "date": "2026-11-29",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Los desconocidos “nerds” chilenos que quieren llevar al Nasdaq una empresa cuántica valorada en US$ 2.930 millones",
-      "country": "Chile",
-      "region": "US",
-      "sector": "",
-      "value": "US$ 2.930 millones",
-      "summary": "Los desconocidos “nerds” chilenos que quieren llevar al Nasdaq una empresa cuántica valorada en US$ 2.930 millones",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSlRVQm4tTnhxMVZvQUdsOEpma3NtRGprV2xqWXFVRHc2YjdQckNBNnloeUJaNEFXT3AyZmpQTTZQR2QycFVYeXE1TkFHaXNMbDIzNmcyUURReVpBS2tqTXhjX3cxa0lNT2xpUEdONTl0SnRGdzUyMHdtU1BkekdZSUlxdWM1blQxd3dzS2llY1NDRWJhR2cycGZIR21uNzBlUnl0Y0lNZ0hiT0Mz?oc=5"
-    },
-    {
       "id": "cl-us4i5s",
       "date": "2026-11-29",
       "approxDate": false,
@@ -660,36 +644,20 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc09zVFVId2dFSXVrRElYY29sRnhGeEFuSHZlY0wxOEs5d25UX0R3eERvcndPa25wMGE5a2NvWGY5TzhkOWRfUXZxVWlyZDExTlhaUkZXcWlCWHRFbXpaZkhpYkxQbEtmcGx0UWF6SDJzaHlYaFR2VkZLVzB6OVZwc0Vmd2VBblFqRDB5WV8xb2xTNXM?oc=5"
     },
     {
-      "id": "cl-z6fj47",
+      "id": "cl-1eansci",
       "date": "2026-11-27",
       "approxDate": false,
       "auto": true,
       "acquirer": "",
       "target": "",
-      "headline": "José Manuel Urenda: “soy optimista en el futuro y no tanto en el presente”",
+      "headline": "Primeros desafíos de la nueva era de Empresas Banmédica: repunte de isapres y activación de proyectos en área clínica",
       "country": "Chile",
       "region": "CL",
-      "sector": "",
+      "sector": "Salud / Farmacéutica",
       "value": null,
-      "summary": "José Manuel Urenda: “soy optimista en el futuro y no tanto en el presente”",
+      "summary": "Primeros desafíos de la nueva era de Empresas Banmédica: repunte de isapres y activación de proyectos en área clínica",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXlpdDJ0akdlVWRWcXlhcjRfRDlvT2hsWFppMWhnQ3VaUkxXQ1RNSWg3N3JfeUlZX1NnR0xjSzQyNUtBcUxKM1lJRmMyTDZGLW15Q1lyeUtMQUR0c2V2Vk5FSWVlRXVOaGxQRE1nazZYNmZpZEk1SllMdl9BSFpZVWk0SEdXZVc2eVZkTnNNelNHUHFuOHl5WE96TkRlX0RoUWphUDFsaG0xNkk?oc=5"
-    },
-    {
-      "id": "cl-uzpqpd",
-      "date": "2026-11-27",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Caso Pirata Gate en Coquimbo: el patrimonio del exalcalde que pasó de $ 45 millones a $ 229 millones en tres años",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": "$ 45 millones",
-      "summary": "Caso Pirata Gate en Coquimbo: el patrimonio del exalcalde que pasó de $ 45 millones a $ 229 millones en tres años",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hLNUNHWlZ0SG1xVUlfa2dyaHp1eWo1NEZ4dEFnN3U1eXFISEVHUE92akd4UUZCQzNucnpRblpmNjVrTTg5TjVnaV8xNjVnc0dOaDJwUjgzTkFPUWhIRG1HcVg1QWFqYVJwVG5JMmhxMlB4a2VhMWJWMlF1SXNtZlF5UWtwbDZtRTNVN2lqd3Nyb3RXYkJNSDBjMVZGZ2tLNEItNk1qMFh4dUtn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTcweW4tN1BXZ1MxUC1ZaHNHOHZfZC1XdWJFRC1Ed1FDbnFFa3FlZFRReWRLMmQwMmtuU3JNcHlBdGJKMzJ2ZjB4OWJHNzJvUUdsSUtTYVl0T0liRGpsUXZzS0F1VjgwUFlob2c3RHpaLWFTUWtaZHE3NUlxSXZ2R2ZSY2R5OVhXUzB6QzQ2d1JKdi1HR2tvTVBYckRNZWdqck1sZmVIVzlEN0F5cGc?oc=5"
     },
     {
       "id": "cl-oup1j8",
@@ -722,22 +690,6 @@
       "summary": "Empresas de torres de Carlos Slim estudian fusión que reuniría más de 63 mil sitios de telecomunicaciones",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlRNWFZvZXV5Y0lPNUNLNmhjTTlMTDB0WldqaS1jSW1JUEFBS0R2RkhjR0xDcDhtOGdTWEJDZUt3X1dSOENIQ09vbm92LTJJRUhDNjRzVm92cVRuVFpPb09ldTR4dG5aS19jVmNxV3RwSDlKdndvRFBKTFJpcDYzOC03SmdCb0kxWUZqblh6R2hhUDJ3TG1EM3UtUXVFVjZwSnA3T1I1QmhjbjhwTUN3?oc=5"
-    },
-    {
-      "id": "cl-tllmed",
-      "date": "2026-11-17",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Banco de Chile, Bci y BancoEstado entran en la recta final por la compra de Transbank",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "Finanzas / Seguros",
-      "value": null,
-      "summary": "Banco de Chile, Bci y BancoEstado entran en la recta final por la compra de Transbank",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHpxY0JKRTduNDI4RWQ5eEtGZGdfUmsyUDBmQjZJMndLZDdUVWdGamVBR0w4cW1Wcy1TTFFjeDFabG8zYnE5SE50bl9MSlQ1RnV5cGdXU2piaDZFVkkxNEJRWHpKcFp0VWNobDNPZlU5cUVMVWkyRTh0Z3Rha01JU3dVbC1yeVBIdDUyYVNNYVlJMTR0akM0czMxb3dTb0drRzM4NFZMQmU2bjkzTUx4RDRIT3htdw?oc=5"
     },
     {
       "id": "cl-oen6eq",
@@ -802,6 +754,22 @@
       "summary": "Tras acuerdo de Televisa para comprar AT&T México, América Móvil vuelve a plantear su interés por ampliar su oferta de servicios",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmd3Z1ltZWJiNE5BSndKMXhHWjBNQzktalhrZjA3TFd0RmNrLVFwZmsxczFsaEw3V1hsdkFxRzlSUExCbXRpRThUUXZNd1FtcDhJbUMwQlNoT0xmVFk2SndMMGtVNkNtWGk5RVVGVFFUZTBvVldNUUFmMXpVV0dubVNuUldaa0VUcXhvWUdwdUNLZFpEdmtfTlhhdjlMRHprYVNJUnpvMHBRaERObm1n?oc=5"
+    },
+    {
+      "id": "cl-y7k5mi",
+      "date": "2026-10-21",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "FNE aprueba adquisición de seis tiendas de conveniencia Ahorra Food Depot en Santiago por parte de SMU",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "Consumo / Retail",
+      "value": null,
+      "summary": "FNE aprueba adquisición de seis tiendas de conveniencia Ahorra Food Depot en Santiago por parte de SMU",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlZ4ZEFhdV9mekM3WkEtUi1QbFBjZ0Foa3VNOUtZci1TdVZjb1BoT0RnQW9vT19VRXp5NzRGbG42aHBQQ05mMDlQNlN0M2FkVVF1ZEVWcnBMTTgyVzJXVkpITi1DNzQzOHVhUTVCeE1PdFpvRnEzczdpQWJ3MGN6dE9NUXdheWVYc21ZUGpXc1ZWUUNqbURFeHU4NG9HdFNJTGdNLWozOU1VMGxBeF9z?oc=5"
     },
     {
       "id": "cl-1kpr9pf",
@@ -964,38 +932,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWQzV05oN2ZldFVWSG5MTlZ6MS0tV2RfaEV4WWVGN3BnaUFKYVpNTkpuVmtsRWlveXZObnZsdGFINlJwUWEtWEdJYzNsTW9QSGg2V0V6RHVuN0Jod1RoMkEtVXQtSUdUZF9mZjZHMGtMZHMtQjZ3MHRWTWxYRl9uZjRTTDZCeXRHdFZ0R25XaDd6dEFxclJ5NmhmYllxZE1XZ2xKMXBXY0c0Wm16cDVuenFDRQ?oc=5"
     },
     {
-      "id": "cl-ovbrdh",
-      "date": "2026-06-05",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Aníbal Mosa declara exitosa su OPA y se transforma en el máximo accionista de ByN",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Aníbal Mosa declara exitosa su OPA y se transforma en el máximo accionista de ByN",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGx2aU0zYmRTWndlMEFIN1JNM290ZWg2aGt1U3BuZzRMS2VGN0RMeVpHalZ5ZjFEVjNTeFpmZWJpYTRhX0dxOVZadFFZLTJNVEdiQVc4UXQwOE82Vk05LVNSSVFrZl9EYS0zSVhSd05XVVhnSENEMnUzLTZHbWNfLWNmVG1ZS0FvWnBKcXRXYVZVQVAwZFB4SGJyYVVPSVdTUXRBRGROalRDaWhSZy1pVVZVWXZRZw?oc=5"
-    },
-    {
-      "id": "latam-bqi0gp",
-      "date": "2026-06-03",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Hanseatic Global Terminals refuerza su presencia en Brasil tras adquirir el 50% de proyecto greenfield de terminal de contenedores",
-      "country": "Chile",
-      "region": "LATAM",
-      "sector": "",
-      "value": null,
-      "summary": "Hanseatic Global Terminals refuerza su presencia en Brasil tras adquirir el 50% de proyecto greenfield de terminal de contenedores",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVFPY3NXMVNnUlM5dEUxUDdPYUxUYnhBVW9qeEpzbnA2S3dobTB3aFU3aE10cGRoNGJGQ1dYcGN5S2x1MEpGeVJDZ283VGlaMkFXa2lzQXMxdGRZUXNWN29TUTloWmZJaVh6bk9hNjVydlZSc09GLWpGajVpNkN3TkxKSHAzeHVrRERiTmx3Y3FjaDZycmplZGt3aV80UjdiUDNCUnJQTGJIaDhFSk01NlE2bw?oc=5"
-    },
-    {
       "id": "aig-everest-colombia-2026",
       "date": "2026-05-30",
       "approxDate": false,
@@ -1008,6 +944,22 @@
       "summary": "AIG acordó adquirir las operaciones de seguros de Everest en Colombia, ampliando su presencia en el mercado asegurador latinoamericano.",
       "source": "Prensa / TTR Data",
       "url": "https://news.google.com/search?q=AIG%20Everest%20Colombia%20insurance%20acquisition%202026"
+    },
+    {
+      "id": "cl-1mpw8vu",
+      "date": "2026-05-26",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Caso Sartor: fondo ligado a Kiblisky financió OPA fallida de Clark y compra de acciones de Azul Azul por parte de Correa",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Caso Sartor: fondo ligado a Kiblisky financió OPA fallida de Clark y compra de acciones de Azul Azul por parte de Correa",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVk1T2xkaTF0M2dGb1BwSkJMU1Vmb29qc0w4eFhpd2pSV3VLbm1MUlExTHlwdEpYSkptbF8wTk4wQ29sNVlDQUR6ZkZieF9YV0lBS09qcXFLc0hmV2tEemFldWpONU40SXU1SlNTQ0VKUklrOGxZUEQxVWtvdm1qTloydU80UzQwamYteUNORGQ1QW9WOC1RNUFEZFVSMXhSRzVGYWtLNENuOVdhLUl4NVFHUERLcmM3bzZjY1p3?oc=5"
     },
     {
       "id": "cl-1ir4qes",
@@ -1114,22 +1066,6 @@
       "summary": "“Interés en aceptar la oferta”: Leonidas Vial prepara salida de Blanco y Negro en OPA de Aníbal Mosa",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQm83MkhTbkJhdEdEN1dITVNCbUV3THNwY2JENHpzSGc3OXdodlJEUzlYaUIwdHVsOXJIdjJGMVVyeGFmYzljdjNjMXQ3X3BkUFktQmkzSVQ5QXZDcTJsRkdkUUY5d1R1Q3RyV1FtaWxqNDJwSkcxZ21YU0pNNGtxZEY4bTNfd1BGbzlYV3Y0alBaX0NwWFNxVjg4RHk1S05pWTdLVENsRmZiVVlINUE?oc=5"
-    },
-    {
-      "id": "cl-1qv0ce0",
-      "date": "2026-04-18",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "4697",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "4697",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTVUxoY0pxMGJ4Y0x6VlllbjVVRGpOUVpBRW9obmJzMEhtZVdLMUxVMEVkcjV1bXdVb2JYOUZNME54c29pMEdOSXktRnEtWGdrVVlKSnBuN0FrendEdGdOLXRFUUJWWTFGbWRvMFgta2U3MGJBTzNFbg?oc=5"
     },
     {
       "id": "eli-lilly-centessa-2026",
@@ -1252,36 +1188,20 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHU1WWVmTUlVVHFhZVdNWmtfS0lEZy03Y05yYkpjVkFIZUhhN2VXLXZ5Q0RCdG85ckZLZlB5R3A3WTJwZVdtc3huaF96YzVPa2NxV19nelpTRXhzOU9wSkZ0VXNiV2VjZnQ2WF94ZmpOUi1QOUlxWm1CZmxMdWpRY2JHQ1AwYV9fbkEzdzFDSU1mcUpvYzZGMUpSNnBCMVBrU0w5UW5GeURFYy01cGFzMm8wTlM?oc=5"
     },
     {
-      "id": "latam-1vbmxdk",
-      "date": "2026-02-04",
+      "id": "cl-1su4is1",
+      "date": "2026-01-23",
       "approxDate": false,
       "auto": true,
       "acquirer": "",
       "target": "",
-      "headline": "Tigo avanza en la toma de control de Movistar en Colombia luego de la presentación de ofertas",
+      "headline": "AFP salen a comprar más acciones de Falabella para asegurar un director en la próxima junta",
       "country": "Chile",
-      "region": "LATAM",
+      "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "Tigo avanza en la toma de control de Movistar en Colombia luego de la presentación de ofertas",
+      "summary": "AFP salen a comprar más acciones de Falabella para asegurar un director en la próxima junta",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUs5cmhUbnRtemE5MFB6emd3Mjc4ODFMdWNya1NtZXhFblktb0M4Q1dhdFZBNklPdEhNX2VyZUxESkVBaEU1QmVTVHNuNl9Sa09WeTh4UEVyN2RxM3FRNE9uUThVUEg1bWFjTVFOM3o4UVpaaDA2c0RxV3UwYzBtVzAtMmVMcmZXZTlrYUh1SU14aHZ1dUQ0?oc=5"
-    },
-    {
-      "id": "latam-lha6pl",
-      "date": "2026-02-03",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Femsa toma el control total de Oxxo en Brasil tras el fin de su sociedad conjunta con Raízen",
-      "country": "Chile",
-      "region": "LATAM",
-      "sector": "",
-      "value": null,
-      "summary": "Femsa toma el control total de Oxxo en Brasil tras el fin de su sociedad conjunta con Raízen",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2ZNXzR4cEVBSlZ4MzNKdkotZGh3eS1BQngzbHpMcENoNEQ1azY3anU2YnRiWmwtRlJZYlNGQ1pla3JFbnR5aEJtbFZEVDRqdE5EcjZGd2tBbFNWYXZyUUdVdEhlbVpTUkdqNjM5MzZrZXAyUHlGa09YUzhPVWVOY3E0Z3pvLUowNTRFWFFrM05wNC1YRzA2OW1ySGtNWm8?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYk5JdWlJYS1YbVFybElWbmJDNDFYb1pZRWdINVhGcDBXcHNMeHE0Qi13NVJ4RGROSVBuMi1hS2RmTVFISVhZWWc1U3BIUFEyYnFybS1sbjljb2JhbzdETUd6bTlBZ096NHluc0pDQkxzZkJlUUpGMWpKNmZaQ2xUbVNON2p6WFNCSDBXcE1rUEUtRmVoUlNORm9NUTJWVzhvSU5J?oc=5"
     },
     {
       "id": "cl-1nldhkw",
@@ -1364,6 +1284,22 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeS1nOVFHODJTT0NWWExDemJydE9zLTlPbUlPR1FMYjFXN0FlWEJfT2dWZkpUUlJRSHlfUlJpYVdEdm81WlBwNF9oUEpqRmtCcmNueE5kbFVvQUN4WktRdjQtMVd3X3EzZEN2V1ZrN04waDNHam9zZ1puZlN6Q1d6NF9xZWRVWWVPbFpYS2hRX2ROSW4yblQ4YWFpWDNOWUxHSjM1QW9VZTR3QVR5NmJzS08xUWVSY0NHSEE?oc=5"
     },
     {
+      "id": "cl-wqnkdu",
+      "date": "2025-11-26",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "Grupo Romero",
+      "target": "Orygen, el mayor generador de energía renovable de Perú",
+      "headline": "",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "Energía",
+      "value": null,
+      "summary": "Grupo Romero acuerda comprar Orygen, el mayor generador de energía renovable de Perú",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVpPM1l2blI1Y1FrRGtKQk1VaWMza1RCZXpGbHg0OVJobnZMZ2J1aE0zamYxWTktS0tNQlI0SDlrNUdrZDlMb2ZSdWlCSlBUWlVNdV91SVNKWENuU2JDV2xOMFpFd1NvcFNEUG41VVBRa0hFeGNyYS05T2E1OU5hdnNudjgwZWFpd3hwTXRNZGNzZkZXenc?oc=5"
+    },
+    {
       "id": "cl-1mqshoc",
       "date": "2025-11-21",
       "approxDate": false,
@@ -1394,6 +1330,22 @@
       "summary": "Apollo retira oferta de US$ 2.100 millones para comprar Papa John’s",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEx2S2J0RDNZcHRLTk1aTDEySVJMczhWYTNzS2xrZlBFR1o3Y2dOV0thc1o4dlVrRVZoV245NHpDYkVmNHNnTmF1Vjl4dzZnWE9fZWVQZkRESzRYZlpQd0R3azlRRTRwYkloS1V1VVVvVG43RTRKZ3d1TjZXbl9pOFpoOFdpU21jNWQ0WGZZWGM0eGtRQXpwNEp3c2hyY0h5MnUySDRR?oc=5"
+    },
+    {
+      "id": "cl-w3w7xw",
+      "date": "2025-10-10",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "¿Cuánto vale Telefónica Chile? La llave para avanzar en su venta",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "Telecomunicaciones",
+      "value": null,
+      "summary": "¿Cuánto vale Telefónica Chile? La llave para avanzar en su venta",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdVB4TldDc0ZIN0RuTzBrd0lrNkZXVDZvd3NCanBTbFB4R043SmRtd2s4OWFRX2NyZmxVVjBfZ2d3TDljNmNsR1VzRkRTcFRiRVRQeTVIa3VsQlNLYUZ3WVVKMGstSnlVNy1rWlBHeXRpejBicVlBR3BrT0toVm1pZjdySG11VUJiSUszWDlOTHN4Y1FoT21nRnpmOFZVdw?oc=5"
     },
     {
       "id": "cl-hmmjl0",
@@ -1604,22 +1556,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG8yWTNQa1RwcXdtSHlPd1JyNDNWdVlXc2pNVGl2VEZ2RWFtQXVEY3ozdl90TFJSSTZLaGUzeUg3WDF6NTNXOXg4VExuMGltcnR5N296RzRsVWluY0xmTnY1dGtQNUFPODhsS1V6aXJhSFhuV0xOYkpmeVk4WnpiS1BiX0tkM0pBWk13MmNROEFsNTZxa25ySjQ0bjBpZW9mYW5QeFVEeWoyYU9fTTgzVU5B?oc=5"
     },
     {
-      "id": "cl-4yl05l",
-      "date": "2025-04-22",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Banco Santander en Perú: \"no seremos un banco global\"",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "Finanzas / Seguros",
-      "value": null,
-      "summary": "Banco Santander en Perú: \"no seremos un banco global\"",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHlUZU4yOXJjSEtlQV95RXoyMmdyV2lzM3BZcFAyYVl3Y2pja1p5MWJKRUNFWEplTmx3bHI3RzcxM3lPMU1ha2N3NjVMX0NxX2ozT1hCeWZSTTBrZmFWYkdKaWpuRG5za0tvU3Z5RWk5RGl6X0F0V1VZVWF4RERXbGFmcjdnc3hRM0h1SldIdS0?oc=5"
-    },
-    {
       "id": "latam-hhawv8",
       "date": "2025-04-06",
       "approxDate": false,
@@ -1764,22 +1700,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZER5eUZQRHQ2dFNVc1E3NGRwVzY0MEIzRHhKNUFBUXY5cHpSMWtpQnBFaWVMb0REZE9rZ1ZYZVVTZmwxSlM5cWROdHJEQkpnRXpTdkRiTnEtWGpDN0dvZFRaUkVYdGJQZ0tVcnRCLUVabG1zZzA1UXkxX2hTSER2S1gtak03RlZvRzVDeFdPbmdtbXJYYUpjd3Q3bUl4OFNxZUhaTXhsb2Fzdw?oc=5"
     },
     {
-      "id": "cl-152xfrw",
-      "date": "2024-11-28",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Estadounidense MLC se baja de la guerra de ofertas por CBB y deja vía libre a Yura",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Estadounidense MLC se baja de la guerra de ofertas por CBB y deja vía libre a Yura",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck9XTkJQTEN1WUxDMlI0SmFUM2ppRFUxOXVYWXlteW5Qd1J4ODAzS29tYS05NktKZVNKUG9XYjMzdlRUenpUQk5teC1naml6R1NGa2xvdU1vWTN1SktENmNMZ1NQNzEzSGNVQVVCbGt3ZnZSMzRtX0s4OG9KeVRPRTF0cy1GSWtMLVYxTWRqU1k0a2E2Wl9FYUUwYjlJU0ZFUnlFMHMxLWlReEJVN2M4cWh3?oc=5"
-    },
-    {
       "id": "cl-zk1xag",
       "date": "2024-11-01",
       "approxDate": false,
@@ -1860,6 +1780,22 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQejdfamxqaHpmQmtPb1p6aENZcjl5LWNWcm5VOER0aDRnOVc4MVZ1dUZsZ0F5cXlZOURZOU51RHZhNGJUcTFXejViZmFKczk0dFNjVmhLLU5nRl9TSm1COUdLZmY0YzNHRy1NVkRvV0ZyNFJIQm96X21oT29naWZRdWkxWU9RNFI3OXV1b2hCTF83LW9DT1B5b0V0ajJOX3llM2NOOGhzUjY?oc=5"
     },
     {
+      "id": "cl-12758cw",
+      "date": "2024-07-19",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "El abc de la nueva marca tras la fusión La Polar-Abcdin",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "El abc de la nueva marca tras la fusión La Polar-Abcdin",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlMxdUN6VUQyN3dVaDI3MXhQRlphaU9Walp6WnM0aUdmWGNKblZBc2kwOHdRanctWWNXQXdzVnlLV2RweGlzT2kxNlZ0UlFWYk1lLVEzNGpsalRNeW5fTU9GSTdLSEFXNHpnMGVhT2pmVVJRTVM0R0xvNWl6MWZtYjRRdFZYV0FuYWs0clI4TGYtN2VU?oc=5"
+    },
+    {
       "id": "cl-12ca448",
       "date": "2024-06-13",
       "approxDate": false,
@@ -1890,6 +1826,22 @@
       "summary": "5 claves para ahorrar en la compra de medicamentos",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaGs4V1c3c0pzU0ptaVhreklaMlFVbEF2VUZvaTZtMmxsN0xkbmVSaURhbmxoVkh4dVJENmJRMFMxaFkwX250MmlIbmUzbzIxU1hEaHltVUhsNmYyS0d3SU1qVlhaS0trd3k3TlVCTHVzZnAyUDRFbDhiTVkySUhaS1hDRUhWWE9jUGFMYmdtRDQzdw?oc=5"
+    },
+    {
+      "id": "cl-1tg2zqe",
+      "date": "2024-05-16",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "DF Tax | Crédito tributario por adquisición de vivienda",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "DF Tax | Crédito tributario por adquisición de vivienda",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVFaRmxzUm9aZ1prRndoU1dfRWh6V0VicWNpQzBySU16THpQNzY3NGNuYTJleU1DaXVMX0Q1eEJDZi11X0wzc1lIRWdTTk9rWGVwSm5oSUNiT0xOYllXUDRjQ0xBV0JFbnBKc19aZlVOaFZpbVBrWUIzNzNPWUNmdkxOUGcweENsUkxqSVo0bUVyMXVpT0E?oc=5"
     },
     {
       "id": "cl-76j1t1",
@@ -2180,6 +2132,22 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHhKMzB1aTFWaXBTUFljQUVTXzhVUngxWVFybG5jNGU4UUFINUxZVUpUY1B4N2NQRHRWUHNqS1hPVHB0ZHZ6eHVsdjVPS2tLOGlLR3hYbXJjMDVTU2NFdWNYQnllWDN1MkFYOENVWjcxdWFtRmdQTDltb3dPaDBuNURQYVNKcEcwMnd0bjRPQWFuc1JBZFZ5NnUxenhfXzE3QnN2bHZRaw?oc=5"
     },
     {
+      "id": "cl-pidz8a",
+      "date": "2023-04-11",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Se cae fusión de Enjoy y Dreams en medio de investigación por posible colusión en licitación de casinos",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Se cae fusión de Enjoy y Dreams en medio de investigación por posible colusión en licitación de casinos",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFM1R09yRUNiMjRyRDhJNE9DLVo4a2pvN3dZMWlwTXAxb2I1aTc5S0ptWGROOUI5UFRxSFVQTGtSNU9nMzZXVGlQNnRkUVIzeVgtMjNwY2I3QnJtWmJIZUhIaDR3bkUxWEJTVGFrdE1lOURjdi1jZW5HYzhMcVF2dVNnclRncmFSa2xuVUZLTnRxemk2VVZNQ1hYQXpTWmlpanU4RlJvTEtGZw?oc=5"
+    },
+    {
       "id": "cl-bvdotd",
       "date": "2023-03-27",
       "approxDate": false,
@@ -2226,6 +2194,22 @@
       "summary": "Rankmi se fusiona con Osmos y recibe fondos de Softbank para fortalecer operación en México",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU01tZ3R0d1RNMDhQVlNhQ25KclVHZDBTT0FEbGRaaktiOEdnQnZ1Qk52U2pEZXVhdFBEcFk5c0tqQjFRbVFqeXNBbVI2b0Iwb0o1TlhfSVRpZFRtSGdVUmtESUJlS0tqRFdPLXZYSlctQzhkZmVDS0tGMV9YcTh3N24wN3U3QmlxRUVvU3dsSUNLSmlxY1NiZWwyQ2sxWlk3TlFZMW9ROVpQYWNaNHlpMUlKUXFXUElIVHc?oc=5"
+    },
+    {
+      "id": "cl-1b8j393",
+      "date": "2023-02-04",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Uber concluye fusión con Cornershop y suma a trabajadores a estructura global",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Uber concluye fusión con Cornershop y suma a trabajadores a estructura global",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdk5fYk5tZlBMU2h6eGZKZmdkR0xJUFNVeWU5T2pwdEhxRXBmQkhfU09qOFAzMTBrTzdlNmJ4YW9PS0NHSkVzQzJKUWs3eTEyUFZIbk5MelpEV3JxbmlYUFk2QXdoLXREUFVkRk1EemJpbHo4RFFsUC1iSmZJOV9jTTFlWndGLUUzU0ZnNHhsT1YtRy1FVmJHWlNpWEsyTFFuVlBXblhRMVNwUQ?oc=5"
     },
     {
       "id": "cl-1atcxj1",
@@ -2612,20 +2596,20 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkFoU0k4YzhpZ0E2Ym1SN0NZUWV2b0l3MlVDSEkxd29XOXdhRWxVRXBwaUVBb0lYYkYyVkxZMk5GRXd3a2tENllRVllYek5Ya3Nwb3FpdVNTZThTMXE3VWRIRElka0dXRmNJZEp6T1dENDlRdGlvUG81RFRaZUxYRVhiREItVzFIcDlacEVvRC0tb0FUVE1PM09DWXR4NjlHRjNNd3Vn?oc=5"
     },
     {
-      "id": "cl-2ek4yo",
-      "date": "2020-04-02",
+      "id": "cl-1034dxc",
+      "date": "2020-02-18",
       "approxDate": false,
       "auto": true,
-      "acquirer": "SoftBank retira oferta de",
-      "target": "de acciones y pone",
+      "acquirer": "Orica",
+      "target": "empresa fabricante de explosivos",
       "headline": "",
       "country": "Chile",
       "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "SoftBank retira oferta de compra de acciones y pone en aprietos a WeWork",
+      "summary": "Orica adquiere empresa fabricante de explosivos en Perú",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0FQV1hBSGRNT0k0Sk9KR1RtNU1uT3AyejEySkMwSldMSGdrcmFRQ0FvdnZVWEpsanF2RTJzbXlsMXE3RzcyeGEzQXZIaVVOMmVuVktWdHJDQ0JvM0lPYTViTXFJZS00cVJUYUp1SWRtMWNKcWlRay1YT0d0YlpZSHJKRlFuaEZOSVNKcWNlR1ZmS2hLeFJQMlBSNG5wNVI1Nkg3RzNyT3ZCSUIzQ1ZjemlfeXZqQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPek5XeUl3a2hUbDdaUXU5YzYxOWZEWEZSQVpfMUhqaEpzT3c4cG0tQkRLQWt2RjFsUDhpVExVRkQ4YlNfQUhLWXp6TVVnUTZVcF9oMTFKZy1CbHI2Q21ja05feko3X3hPbXpHR2dlWEo1VE53MXRWM2RsOFRmSVl0Yk8yYUUwVU9QOHhLbjcwQkJXQnhMa3hScQ?oc=5"
     },
     {
       "id": "cl-5v6hha",
@@ -2724,22 +2708,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHFnLWUxMzY2ZktnWnRleFBIa0R3ZFhZalk4NFMtdHczdm5iUGh5elN5VHQ2bGZtelgyUXpIRm9Jb2hpb25MTHA3SzI2bXhMMWROaGRMY1FERTVXWFc3VlppYW9FT0tQbDF2M2w2cGYxSmxmR3pVcm0zM21zZ1FucS1WUFFjRF9lRExTSXhubTd6enRPRHF5Tnh5REFENDdrdXVfZw?oc=5"
     },
     {
-      "id": "cl-8wktd3",
-      "date": "2019-01-30",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "Forus abre la billetera y",
-      "target": "marca de zapatos Aldo",
-      "headline": "",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Forus abre la billetera y adquiere marca de zapatos Aldo en Uruguay",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnBlb0hxcE5uZ0p6WFJfaTJOa0ZuLUlMQXZYalRBYnYtUmRrODd5dnBWRFV5MGpWZzNWOFFKTERkcF9Pa0tKdFZhSmcwdHN4bi00RE1JTUd6YVlGUDFkQmJJdGVJaXRibGVLTTlRaDVZVWRHVUt6MmFjbXBMRnpYTXZ6MXp5TVdvcjNUNEVNMXJsZ2M3YnVPbnhKWUhlell5LW5md3k3aHY?oc=5"
-    },
-    {
       "id": "cl-12x0hs4",
       "date": "2018-12-26",
       "approxDate": false,
@@ -2772,20 +2740,20 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXotN0cwUkpiTEt2RVJLYWxoemx0QUI4THdmTXhuRVEtOGg3bEdVVkVFVnFfVFltREd1MDBaSWZZRHg3RFFNRnZfN0pUZTZQcm9BX2dhS0xLQUs2MF9aLVJFM25uNWZrUDcwVlFRcE9xc2hWN1ZfRUExWGtvbmpJbkhXNTM2WUx0ZE9oUklqR1l3TEdoTl9kbHd1bElLcnhlNU15YVM2Z1ZmbmY1Rk0yTEJYYXQ1YmlzamFaZHVXcWhNTGlD?oc=5"
     },
     {
-      "id": "cl-rwn5ch",
-      "date": "2018-12-06",
+      "id": "cl-1dyzxkp",
+      "date": "2018-09-07",
       "approxDate": false,
       "auto": true,
-      "acquirer": "Fondo de LarrainVial y Patio",
-      "target": "edificio de oficinas de excontrolador de Cruz Verde",
-      "headline": "",
+      "acquirer": "",
+      "target": "",
+      "headline": "El difícil camino de HDI Seguros tras la adquisición de Magallanes",
       "country": "Chile",
       "region": "CL",
       "sector": "",
       "value": null,
-      "summary": "Fondo de LarrainVial y Patio adquiere edificio de oficinas de excontrolador de Cruz Verde",
+      "summary": "El difícil camino de HDI Seguros tras la adquisición de Magallanes",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0M0M3NBSW9KLUZTS3IyaUk3Zm5QQTFNMGd4LUp4aXdZMDFWOFNtUjhqV1BnVmhrZTY5TDFzZHE3M0s1c2ptTTVtZFptMjV6UkxBZXVacUFwaExlVWhkT25qZld5ZkdlTW5WUHFsUm9xQ0hFVTNwT0ZNUDNfN2lndThCZjZPZExXZ2hXVjVYMnMtcUtCNG14cEtRWGlyNkc5alQxdXMtWDlnLVpZRFFVSnhFcFVGWjRm?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSDBpOXE3eUs2T01KMkdndzRqcUhsWkRSUm9FSG84RU1vbnhzTzV0a3BMZ08yX1ZGQTdDd3NiN3NCejdmV1NiSzJycGFDYm10bEJyYU9DOHFDOHd2RHdTU2Fra1FsV2ttYlpJU3JTR3A3ZEVfdTNDWDhyaklrUEZEdWEyN1pfUFc4cVJ1b2N0UGw1cC1SVndWbWJIcGJmX0tIV29VT2FnNjdBT0tJcmMzamtQOA?oc=5"
     },
     {
       "id": "cl-164onrr",
@@ -2820,6 +2788,38 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm5hbkxzdUlBVVR4b3ZlYW4tOGE0RkpJbFpqQllYNVJyU084VkxvMFE4bnd4THJBalFyb0hudXFUOTdCanRZLWVkOGswUk0wU1JmZmZiVFJMRjQ3aUVLd3RNc2RfWWQyQ3ZzWTdTRHIwMWMzSVJzT0tXc0ZCMVphZ2FlZVVKc3FvaUtXMV9mODZYSkF4YjVyTWhKbEpKcHBIWFRnSTYzS1dGZw?oc=5"
     },
     {
+      "id": "cl-13r5z6h",
+      "date": "2018-07-10",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Los Héroes alcanza acuerdo con Caja Gabriela Mistral para fusión",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Los Héroes alcanza acuerdo con Caja Gabriela Mistral para fusión",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1F4Tjk3RkFFczJIendJakJvVS1ZUWR3YkZhTHBMdGxhZzVJNWxuc0FQOGlYN005b2hVei1BaFJPYmxjWE94VzNnZUZGWUJHaFFpY0cwcVFkTkFrYzhpcGFFZTd6SEpyREtPaHFMbm56SFBVTGFrZHMwVEJsem1wTWVibHk4SDlSY0t2bVFnTmpudURnbUJRbE5VdHJjNW5HMjF6WW1HNHpKNG12aHVV?oc=5"
+    },
+    {
+      "id": "cl-pj5dbv",
+      "date": "2018-06-08",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Licitación de casinos: Enjoy arrasa y se queda con cuatro de las cinco plazas en disputa",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Licitación de casinos: Enjoy arrasa y se queda con cuatro de las cinco plazas en disputa",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNmNSNm93X1A0ajRiQW5QVlBDcjhXZTBXUmxaNTJVZ21zd0xneHQxQVpjc09fejQ4Wkg2NmVaLUhIZTRLQ2FWTTNuRVJGLU9nRUhuWUhmRjI0VjRVa0d5ZlNXNnY3YmxiUEw0VGVlWEdUZ2Jka3Vlbll5SHlGU0V3b2VmekNrS2pTNEhLR2JuMnFtOUhMTVdScnljZXB5TlIzYWlyMGpXMm1RX0U?oc=5"
+    },
+    {
       "id": "cl-15akvt0",
       "date": "2018-06-01",
       "approxDate": false,
@@ -2850,22 +2850,6 @@
       "summary": "AquaChile adquiere la totalidad de Salmones Magallanes por US$ 255 millones",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1FHR3ZzZFJET2tLMGhCcVk2c2o3NWV2bF9uUVljd1gwT2Zta1VPZDZtcV9ZQTZYUFhKcldUWE4xaTNFU3FGSHNIejJEdDR1cmd4dEc4T2xTMFRIc0RaMFQxY3lpVEswVGRsZkRHN2Y0SUJnbFl4RUtseDRqY0w4eW5KUXdZWkJHR3pNcktjTFJKQXBRbWduRUxlV2xZOXFQWGthLXdCSWhVM1NfNldJMQ?oc=5"
-    },
-    {
-      "id": "cl-1utjv75",
-      "date": "2018-05-17",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "Negocio cerrado: la china Tianqi Lithium",
-      "target": "el 24% de SQM",
-      "headline": "",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "Minería",
-      "value": "US$ 4.000 millones",
-      "summary": "Negocio cerrado: la china Tianqi Lithium acuerda adquirir el 24% de SQM en más de US$ 4.000 millones",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDhLTFVqNnRlUVEtT3RReGxqY3JZakdzN3c3M1pGVXM5ZGRYU3pTVExLZkxIb3dndlBaWkozbDRZZG56aXI4SmFzaXlCOWs5M2U2cHdNaDdKRkNuVHJIVEphVHFTZkM3MWdLMGhNOTVNLWhxZnFwMG5YZWVLbzZZWG1mblNEX2tuQmxqM2FEVU9YekY5U09zclZmSGVNLS1FWjVkT3BZcw?oc=5"
     },
     {
       "id": "cl-1rguam1",
@@ -2980,22 +2964,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOal9sZHhzMmt2N1pfalhJMjFHRXAxVGZzUHpzWE10d3JiRTR4NWhGVjJUNkM1S09qVWNBSUVhZUUwTWpmaTRMbjd5aDVwYkgxMm9sUms4TUI5NmZpQlJJMmtSaUNyVHJib0p5dENrS0ZCbWJjcjZQU25sUy1fa1MxUnA0R0dyZWM5NDJFdFhCcERvYlotYUdMTUMteGg2QmM?oc=5"
     },
     {
-      "id": "cl-16x3l38",
-      "date": "2015-08-26",
-      "approxDate": false,
-      "auto": true,
-      "acquirer": "",
-      "target": "",
-      "headline": "Crece oferta de autos de alta gama: McLaren abre hoy su primera tienda regional en Chile",
-      "country": "Chile",
-      "region": "CL",
-      "sector": "",
-      "value": null,
-      "summary": "Crece oferta de autos de alta gama: McLaren abre hoy su primera tienda regional en Chile",
-      "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkxGRU1sZ2htZWtnVW1mU3lkX2dQTkh3UnpFSDVzaDU4TUZLX3A2dXFCUTREQ1cyaGh3bWFmYVptZG44UjJsOGpaTE5xVVdrcnBnR1BRbjdCTXR1Yi1yaWpVQjJDNzE3WElWX0R6emJNWWllbWx3djJRakpIODh6R1RacW1nRFZXQTdvWDQ4cEpreEItT1BqLV9CaWRMS1VONFd4WUNXcl9ySmM?oc=5"
-    },
-    {
       "id": "cl-nx1o8d",
       "date": "2015-05-19",
       "approxDate": false,
@@ -3092,20 +3060,20 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm82TUROc004T3NtMjNJSm9yd1JfcEFkdDd3Zzlja2VvSFVTWWw1REZISVBzSFFPbGNPeEN6eFBNcG1VQzcxU1E2QW5XcUNqeXdyclpWa2dTX2VNZ1M4ejZzSHFRb1FKeHFWOEF2QXpnN3A4WXRQRjFMdVAzcFFkX3drUFllRDdaMXVFcDlHcVJaVEREV1F5Q0lHeTc4dVloQk5N?oc=5"
     },
     {
-      "id": "cl-1i27oh7",
-      "date": "2012-02-03",
+      "id": "cl-vxcxz",
+      "date": "2012-12-12",
       "approxDate": false,
       "auto": true,
-      "acquirer": "Cruz Blanca Salud",
-      "target": "clínica Santa Lucía",
+      "acquirer": "Dueño de Gucci",
+      "target": "participación mayoritaria",
       "headline": "",
       "country": "Chile",
       "region": "CL",
-      "sector": "Salud / Farmacéutica",
+      "sector": "",
       "value": null,
-      "summary": "Cruz Blanca Salud adquiere clínica Santa Lucía",
+      "summary": "Dueño de Gucci adquiere participación mayoritaria en la joyería Qeelin",
       "source": "Diario Financiero",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQlBmX3Z5WHRKYXFlV2liMGEwYzQ2UTB1RU8tVll0RDFremhKeU5NTHlvNUNxVVZpLWFqck5NblNRNVhsbWVCUmJyVTRZcDloRm9BanFxd3BmUzFlNXcxLXJDcm5TemlrY0N6ems1NmdJa19vSGp6Wl9NUDdmdy1oMWJiOWJkN1Q2ZTl6Wg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3hmelg1STR0UmhtZEw3WUxZdTFaRHhidDQwQnJMdUJvTmxULW1TSHNjdklyU3ZLRnZiZ2xxMWZqOGoweDV0bmlCYWxYOGoydUtRRmNpa1UweGQ5Y2k0NlRQYlZqb0dkX3QtQzZkaldqR212eW9UVWJITWpZNDNlV05XSFJ2aDNVNHBHX0xBYkZIMEN5TnVIVFdhNU91cExaazJDMw?oc=5"
     },
     {
       "id": "cl-ky9tsf",
@@ -3122,6 +3090,22 @@
       "summary": "Gobierno distingue a las primeras 43 empresas en adquirir sello Pro Pyme",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzZZbDVwVU04V1JjSkNkT3liSWhhaGU3S1dtYTBoVFlGT1hFX21LT2xQRTd5MTdoTnJxOERPQ2dtZ0tER2xDS0Z6M3ZQTDBLc2stRHgtYUFVaEQ4ejVSeGFXWk1vd1FPd19adUQyTTJka04wc283QmFvUHEyY3RYVTg2LWNiODlibFdTa3pyeEd6NkR5c1d0clZZTFZJUkRZV1d3WUpnUkpmOUxRTDktZXVTQ3psTTBpMzlN?oc=5"
+    },
+    {
+      "id": "cl-ibkfcj",
+      "date": "2011-03-08",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "Soplan nuevos vientos de fusión en el mundo",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "Soplan nuevos vientos de fusión en el mundo",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlUyVEJNenFUTGxLVEVKVENtYW81RFJDa0ZQelJUVFBJVUh3Qi1EZTIyZjBxc05acnZpbkVzOGlDNmVhV1p3OW42ZUtqbk5oZ2VBS3JLU2tqOVFMd3RuRlFHZVRiZUNfbDUwODgwazEtOS1IMmUtMzdoRFNlZnZxVTBiSnlic2Fic0Jka3lsd3BsMjA?oc=5"
     },
     {
       "id": "cl-6ayjuq",
@@ -3186,6 +3170,22 @@
       "summary": "Fusión entre Scotiabank y Banco del Desarrollo registra 70% de avance",
       "source": "Diario Financiero",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM09JWTdvbWJjTkdzN3JrVmwtS2ZrWm5rRVQ2UnlnTmZ4bmFzcS13QUIyVWE5RUhWWnNmbGx5Q0hTZ0k0OG9ObzVyYVl5MEVmcFJsbEdYYWhGZXZ6ekF0elUtVUF3SDNCRkw3TGVDcWp0SkpsX19vR3RVTkJ5RkMtTTFXRkJRaHBuSmdta1YzUzVBVC1NOXlfUGFTTQ?oc=5"
+    },
+    {
+      "id": "cl-15l7vw6",
+      "date": "2009-02-18",
+      "approxDate": false,
+      "auto": true,
+      "acquirer": "",
+      "target": "",
+      "headline": "CCU habría adquirido acciones de empresa de bebidas de Paraguay",
+      "country": "Chile",
+      "region": "CL",
+      "sector": "",
+      "value": null,
+      "summary": "CCU habría adquirido acciones de empresa de bebidas de Paraguay",
+      "source": "Diario Financiero",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0JBUHdKV3BVVEhxUzgzTjhfblJIejlTVzZkdHIzMkNZNF9zRFNfdXdKbWdYMm9uVndfWmhYUXpHa2tObzd0Mk00MTZCWnV6ZWY1cGhyQW5DWGtVdDNKNlpxT083MWRxUHJCQ0RWM0Ffcl9GMTJDZmlRaGlkZ0stSUVETENVS1NmNGFCMjRlX3lSd1Vo?oc=5"
     }
   ]
 }
